@@ -1,0 +1,20 @@
+# hostnames das tasks no Postgres
+   hostname   | tasks 
+--------------+-------
+ 34f4751e47bf |    66
+ worker-3     |    35
+ worker-1     |    33
+ worker-2     |    32
+ 2c4a001519f7 |     5
+ 455202c4e81c |     4
+ 468c32a36080 |     3
+ abe11982bd0e |     3
+ 9f88bee3806e |     3
+ 0efdd65f6271 |     2
+ acbba2296e40 |     2
+ 3f4226e3258e |     2
+ 514566eb6a87 |     2
+(13 rows)
+
+# containers de worker (docker ps)
+468c32a36080  airflow-workers-airflow-worker-5

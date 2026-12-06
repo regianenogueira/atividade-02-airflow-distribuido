@@ -1,0 +1,23 @@
+[2026-12-06T20:33:05.278+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-06T20:33:05.323+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: atividade02_marketplace.capturar_products pico_1796589146101584466_1 [queued]>
+[2026-12-06T20:33:05.340+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: atividade02_marketplace.capturar_products pico_1796589146101584466_1 [queued]>
+[2026-12-06T20:33:05.341+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2026-12-06T20:33:05.376+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): capturar_products> on 2026-12-06 20:31:26+00:00
+[2026-12-06T20:33:05.392+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1448) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-12-06T20:33:05.398+0000] {standard_task_runner.py:72} INFO - Started process 1451 to run task
+[2026-12-06T20:33:05.397+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'atividade02_marketplace', 'capturar_products', 'pico_1796589146101584466_1', '--job-id', '150', '--raw', '--subdir', 'DAGS_FOLDER/atividade02_marketplace.py', '--cfg-path', '/tmp/tmp737azbjk']
+[2026-12-06T20:33:05.401+0000] {standard_task_runner.py:105} INFO - Job 150: Subtask capturar_products
+[2026-12-06T20:33:05.531+0000] {task_command.py:467} INFO - Running <TaskInstance: atividade02_marketplace.capturar_products pico_1796589146101584466_1 [running]> on host 34f4751e47bf
+[2026-12-06T20:33:05.747+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='atividade02_marketplace' AIRFLOW_CTX_TASK_ID='capturar_products' AIRFLOW_CTX_EXECUTION_DATE='2026-12-06T20:31:26+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='pico_1796589146101584466_1'
+[2026-12-06T20:33:05.750+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-12-06T20:33:05.757+0000] {logging_mixin.py:190} INFO - [PRODUCTS] iniciando no worker 34f4751e47bf
+[2026-12-06T20:33:06.124+0000] {logging_mixin.py:190} INFO - [PRODUCTS] 20 registros recebidos da API
+[2026-12-06T20:33:23.660+0000] {base.py:84} INFO - Retrieving connection 'marketplace_db'
+[2026-12-06T20:33:23.676+0000] {logging_mixin.py:190} INFO - [PRODUCTS] gravado no banco pelo worker 34f4751e47bf
+[2026-12-06T20:33:23.677+0000] {python.py:240} INFO - Done. Returned value was: {'entidade': 'products', 'registros': 20, 'worker': '34f4751e47bf'}
+[2026-12-06T20:33:23.713+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-12-06T20:33:23.714+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=atividade02_marketplace, task_id=capturar_products, run_id=pico_1796589146101584466_1, execution_date=20261206T203126, start_date=20261206T203305, end_date=20261206T203323
+[2026-12-06T20:33:25.549+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-06T20:33:25.560+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

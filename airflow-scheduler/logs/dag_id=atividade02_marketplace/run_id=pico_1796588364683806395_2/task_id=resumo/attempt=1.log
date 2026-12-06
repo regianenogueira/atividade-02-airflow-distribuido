@@ -1,0 +1,23 @@
+[2026-12-06T20:19:54.267+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-06T20:19:54.295+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: atividade02_marketplace.resumo pico_1796588364683806395_2 [queued]>
+[2026-12-06T20:19:54.308+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: atividade02_marketplace.resumo pico_1796588364683806395_2 [queued]>
+[2026-12-06T20:19:54.308+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2026-12-06T20:19:54.330+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): resumo> on 2026-12-06 20:17:24+00:00
+[2026-12-06T20:19:54.378+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=70) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-12-06T20:19:54.381+0000] {standard_task_runner.py:72} INFO - Started process 71 to run task
+[2026-12-06T20:19:54.381+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'atividade02_marketplace', 'resumo', 'pico_1796588364683806395_2', '--job-id', '145', '--raw', '--subdir', 'DAGS_FOLDER/atividade02_marketplace.py', '--cfg-path', '/tmp/tmp7k4qbqsd']
+[2026-12-06T20:19:54.383+0000] {standard_task_runner.py:105} INFO - Job 145: Subtask resumo
+[2026-12-06T20:19:54.453+0000] {task_command.py:467} INFO - Running <TaskInstance: atividade02_marketplace.resumo pico_1796588364683806395_2 [running]> on host 455202c4e81c
+[2026-12-06T20:19:54.623+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='atividade02_marketplace' AIRFLOW_CTX_TASK_ID='resumo' AIRFLOW_CTX_EXECUTION_DATE='2026-12-06T20:17:24+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='pico_1796588364683806395_2'
+[2026-12-06T20:19:54.624+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-12-06T20:19:54.627+0000] {logging_mixin.py:190} INFO - users     ->  10 registros | worker 34f4751e47bf
+[2026-12-06T20:19:54.628+0000] {logging_mixin.py:190} INFO - products  ->  20 registros | worker 455202c4e81c
+[2026-12-06T20:19:54.628+0000] {logging_mixin.py:190} INFO - carts     ->   7 registros | worker 455202c4e81c
+[2026-12-06T20:19:54.628+0000] {python.py:240} INFO - Done. Returned value was: {'total': 37, 'workers': ['34f4751e47bf', '455202c4e81c']}
+[2026-12-06T20:19:54.656+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-12-06T20:19:54.656+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=atividade02_marketplace, task_id=resumo, run_id=pico_1796588364683806395_2, execution_date=20261206T201724, start_date=20261206T201954, end_date=20261206T201954
+[2026-12-06T20:19:54.684+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-06T20:19:54.708+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-06T20:19:54.712+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

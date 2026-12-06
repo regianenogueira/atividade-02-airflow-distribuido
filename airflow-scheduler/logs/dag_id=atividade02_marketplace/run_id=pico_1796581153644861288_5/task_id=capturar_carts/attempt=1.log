@@ -1,0 +1,24 @@
+[2026-12-06T18:19:47.004+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-06T18:19:47.033+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: atividade02_marketplace.capturar_carts pico_1796581153644861288_5 [queued]>
+[2026-12-06T18:19:47.052+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: atividade02_marketplace.capturar_carts pico_1796581153644861288_5 [queued]>
+[2026-12-06T18:19:47.053+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2026-12-06T18:19:47.077+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): capturar_carts> on 2026-12-06 18:14:13+00:00
+[2026-12-06T18:19:47.088+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1140) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-12-06T18:19:47.091+0000] {standard_task_runner.py:72} INFO - Started process 1143 to run task
+[2026-12-06T18:19:47.091+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'atividade02_marketplace', 'capturar_carts', 'pico_1796581153644861288_5', '--job-id', '89', '--raw', '--subdir', 'DAGS_FOLDER/atividade02_marketplace.py', '--cfg-path', '/tmp/tmpq2cwaw63']
+[2026-12-06T18:19:47.094+0000] {standard_task_runner.py:105} INFO - Job 89: Subtask capturar_carts
+[2026-12-06T18:19:47.178+0000] {task_command.py:467} INFO - Running <TaskInstance: atividade02_marketplace.capturar_carts pico_1796581153644861288_5 [running]> on host worker-1
+[2026-12-06T18:19:47.309+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='atividade02_marketplace' AIRFLOW_CTX_TASK_ID='capturar_carts' AIRFLOW_CTX_EXECUTION_DATE='2026-12-06T18:14:13+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='pico_1796581153644861288_5'
+[2026-12-06T18:19:47.311+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-12-06T18:19:47.316+0000] {logging_mixin.py:190} INFO - [CARTS] iniciando no worker worker-1
+[2026-12-06T18:19:48.591+0000] {logging_mixin.py:190} INFO - [CARTS] 7 registros recebidos da API
+[2026-12-06T18:20:06.124+0000] {base.py:84} INFO - Retrieving connection 'marketplace_db'
+[2026-12-06T18:20:06.139+0000] {logging_mixin.py:190} INFO - [CARTS] gravado no banco pelo worker worker-1
+[2026-12-06T18:20:06.140+0000] {python.py:240} INFO - Done. Returned value was: {'entidade': 'carts', 'registros': 7, 'worker': 'worker-1'}
+[2026-12-06T18:20:06.191+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-12-06T18:20:06.192+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=atividade02_marketplace, task_id=capturar_carts, run_id=pico_1796581153644861288_5, execution_date=20261206T181413, start_date=20261206T181947, end_date=20261206T182006
+[2026-12-06T18:20:06.228+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-06T18:20:06.264+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-06T18:20:06.267+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
